@@ -2,11 +2,13 @@
 
 Desenvolvedor Full Stack & IA · Santarém, PA
 
-Desenvolvimento de sistemas de gestão e aplicações de IA em produção. Atualmente responsável pelo ERP que opera uma rede de academias e pelos agentes de IA que atendem os alunos via WhatsApp com dados reais desse sistema.
+Desenvolvedor Full Stack com foco em desenvolvimento assistido por IA. Responsável de ponta a ponta pelo ERP que opera uma rede de academias e pelos agentes de IA que atendem os alunos via WhatsApp com dados reais desse sistema: do levantamento das necessidades com a operação à definição de funcionalidades e arquitetura, integração entre sistemas, testes e publicação em produção.
 
 ---
 
 ### Experiência atual
+
+**Forma de trabalho**: desenvolvimento assistido por IA, com especificação das tarefas, revisão do código gerado, testes e validação em produção.
 
 **ERP MOVFIT**: sistema multiunidade com matrícula, contratos, financeiro, caixa/PDV, estoque, metas por consultor e permissões por papel.
 
@@ -24,20 +26,21 @@ Desenvolvimento de sistemas de gestão e aplicações de IA em produção. Atual
 | [document-image-ocr-api](https://github.com/EdreiM/document-image-ocr-api) | Extração de CPF de fotos de documentos |
 | [PosTechFIAP-Fase2](https://github.com/EdreiM/PosTechFIAP-Fase2) | Projeto da Pós Tech em IA para Devs (FIAP) |
 
-### Stack
+### Tecnologias usadas nos projetos
 
 | Área | Tecnologias |
 |---|---|
-| **Back-end** | Java, Spring Boot, Node.js, Python (FastAPI), RabbitMQ |
-| **Front-end** | React, TypeScript, Vite, Tailwind CSS |
-| **Dados** | PostgreSQL, Flyway, SQL |
-| **IA** | LLMs (OpenAI, Claude), agentes, RAG, n8n |
-| **DevOps** | Docker, Docker Swarm, Portainer, GitHub Actions |
+| **Back-end** | Java, Spring Boot, RabbitMQ |
+| **Front-end** | React, TypeScript, Vite |
+| **Dados** | PostgreSQL, Flyway |
+| **IA** | LLMs (OpenAI, Anthropic), agentes de atendimento, RAG, n8n |
+| **DevOps** | Docker, Docker Swarm, Portainer, Git |
 
 ### Formação
 
 - Pós Tech – IA para Devs · FIAP · em andamento
-- Análise e Desenvolvimento de Sistemas · IFPA
+- Tecnólogo em Análise e Desenvolvimento de Sistemas · Unopar · 2025
+- Técnico em Informática · IFPA · 2015–2018
 
 ### Contato
 
